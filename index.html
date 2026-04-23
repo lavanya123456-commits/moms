@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Moms Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Moms</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Cart (0)</a>
+    <a href="#">Login</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Filters</h3>
+
+    <label>Category</label>
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="lip">Lip Balms</option>
+      <option value="skin">Moisturizers</option>
+    </select>
+
+    <label>Sort By</label>
+    <select id="sortFilter">
+      <option value="default">Default</option>
+      <option value="low">Price Low to High</option>
+      <option value="high">Price High to Low</option>
+    </select>
+  </aside>
+
+  <!-- Products -->
+  <main>
+    <div id="product-list" class="products"></div>
+  </main>
+
+  <!-- Product Details Section -->
+<div id="product-details" style="
+  margin: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+">
+  <h2>Click a product to see details</h2>
+</div>
+
+</div>
+<script src="https://unpkg.com/neo4j-driver"></script>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
